@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <title>Mobile specifications</title>
+</head>
+
+<body>
+    <div class="container py-5">
+        <div class="text-center mb-4">
+            <h1 class="display-5">Mobile Spec Finder</h1>
+            <p class="text-muted">Select a brand and model to view detailed specifications</p>
+        </div>
+
+        <div class="row g-3 align-items-end">
+            <div class="col-md-4">
+                <label for="brand" class="form-label px-2">Brand</label>
+                <select id="brand" class="form-select" onchange="selectedBrand()">
+                    <option value="">Select Brand</option>
+                </select>
+            </div>
+
+            <div class="col-md-4">
+                <label for="model" class="form-label px-2">Model</label>
+                <select id="model" class="form-select">
+                    <option value="">Select Model</option>
+                </select>
+            </div>
+
+            <div class="col-md-4">
+                <button id="search" class="btn btn-primary w-100" onclick="search()">Search</button>
+            </div>
+        </div>
+
+        <div id="specs" class="mt-5"></div>
+    </div>
+    <script src="./app.js"></script>
+</body>
+
+</html>
